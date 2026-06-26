@@ -1,0 +1,5 @@
+Income_Group,Loan_Size,total,default_rate_pct
+"Low Income","High Loan",18945,24.67
+"Higher Income","High Loan",149511,10.86
+"Low Income","Low Loan",4142,10.26
+"Higher Income","Low Loan",33989,7.86
